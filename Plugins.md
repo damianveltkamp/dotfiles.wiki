@@ -25,7 +25,7 @@ In this setup I make use of the folowing plugins:
 - [Onedark vim](https://github.com/joshdick/onedark.vim)
 - [Lspkind nvim](https://github.com/onsails/lspkind-nvim)
 
-### Installing plugins with packer
+### Installing plugins with packer in Lua
 
 ```lua
 vim.cmd [[packadd packer.nvim]]
