@@ -1,7 +1,3 @@
-## Sane default's
-
-In my Nvim setup I have some sane default settings which will make your editing experience a lot more enjoyable.
-
 ## Code to set all the sane defaults
 
 ### Lua script
