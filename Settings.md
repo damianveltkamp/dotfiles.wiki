@@ -4,6 +4,42 @@ In my Nvim setup I have some sane default settings which will make your editing 
 
 ## Code to set all the sane defaults
 
+### Lua script
+
+```
+function setOption(scope, key, value)
+  local scopes = {global = vim.o, buffer = vim.bo, window = vim.wo}
+  scopes[scope][key] = value
+  if scope ~= 'global' then scopes['global'][key] = value end
+end
+
+vim.cmd 'syntax on'
+vim.cmd 'set noswapfile'
+vim.cmd 'set cindent'
+vim.cmd 'set signcolumn=yes'
+setOption('global', 'mouse', 'a')
+setOption('global', 'encoding', 'utf-8')
+setOption('window', 'number', true)
+setOption('window', 'relativenumber', true)
+setOption('global', 'clipboard', 'unnamedplus')
+setOption('buffer', 'expandtab', true)
+setOption('buffer', 'tabstop', 2)
+setOption('buffer', 'shiftwidth', 2)
+setOption('buffer', 'softtabstop', 2)
+setOption('global', 'hidden', true)
+setOption('global', 'showmode', false)
+setOption('window', 'wrap', false)
+setOption('global', 'backup', false)
+setOption('global', 'undofile', true)
+setOption('global', 'undodir', os.getenv( "HOME" ) .. '/.config/nvim/undodir')
+setOption('global', 'scrolloff', 16)
+setOption('buffer', 'autoindent', true)
+setOption('global', 'smarttab', true)
+setOption('buffer', 'smartindent', true)
+```
+
+### Vimscript
+
 ```
 syntax on
 set mouse=a
@@ -25,6 +61,7 @@ set backup=false
 set undofile=true
 set undodir=~./config/nvim/undodir
 set scrolloff=16
+set wrap=false
 ```
 
 ### Syntax on
@@ -100,3 +137,7 @@ Sets a location for the undofile's to be saved to.
 ### Scrolloff = 16
 
 Makes it possible so that when scrolling in the document the document will start scrolling when there are 16 lines between your cursor and the bottom of the file.
+
+### Wrap = false
+
+Makes sure that line do not get wrapped when they are longer then buffer width.
