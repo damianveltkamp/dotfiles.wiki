@@ -1,1 +1,25 @@
-TODO
+## Plugins
+
+In this setup I make use of the folowing plugins:
+
+- [Vim fugitive](https://github.com/tpope/vim-fugitive)
+- [Emmet vim](https://github.com/mattn/emmet-vim)
+- [Telescope nvim](https://github.com/nvim-telescope/telescope.nvim)
+- [Fern vim](https://github.com/lambdalisue/fern.vim)
+- [Nerdfont vim](https://github.com/lambdalisue/nerdfont.vim)
+- [Fern render nerdfont vim](https://github.com/lambdalisue/fern-renderer-nerdfont.vim)
+- [Glyph palette vim](https://github.com/lambdalisue/glyph-palette.vim)
+- [Vim commentary](https://github.com/tpope/vim-commentary)
+- [Vim surround](https://github.com/tpope/vim-surround)
+- [Vim gitgutter](https://github.com/airblade/vim-gitgutter)
+- [Lualine nvim](https://github.com/hoob3rt/lualine.nvim)
+- [Quick scope](https://github.com/unblevable/quick-scope)
+- [Vim twig](https://github.com/nelsyeung/twig.vim)
+- [Undotree](https://github.com/mbbill/undotree)
+- [Nvim lspconfig](https://github.com/neovim/nvim-lspconfig)
+- [Nvim compe](https://github.com/hrsh7th/nvim-compe)
+- [Nvim lightbulb](https://github.com/kosayoda/nvim-lightbulb)
+- [Auto pairs](https://github.com/jiangmiao/auto-pairs)
+- [Snippets nvim](https://github.com/norcalli/snippets.nvim)
+- [Onedark vim](https://github.com/joshdick/onedark.vim)
+- [Lspkind nvim](https://github.com/onsails/lspkind-nvim)
