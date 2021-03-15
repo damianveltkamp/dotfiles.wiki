@@ -2,10 +2,7 @@
 
 In my Nvim setup I have some sane default settings which will make your editing experience a lot more enjoyable.
 
-<details>
-<summary>Code to set all the sane defaults</summary>
-
-#### Vimscript
+## Code to set all the sane defaults
 
 ```
 syntax on
@@ -29,8 +26,6 @@ set undofile=true
 set undodir=~./config/nvim/undodir
 set scrolloff=16
 ```
-
-</details>
 
 ### Syntax on
 
