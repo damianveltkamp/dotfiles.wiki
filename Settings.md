@@ -2,6 +2,36 @@
 
 In my Nvim setup I have some sane default settings which will make your editing experience a lot more enjoyable.
 
+<details>
+<summary>Code to set all the sane defaults</summary>
+
+#### Vimscript
+
+```
+syntax on
+set mouse=a
+set encoding=utf-8
+set number=true
+set relativenumber = true
+set signcolumn=yes
+set clipboard=unnamedplu
+set expandtab=true
+set tabstop=2
+set shiftwidth=2
+set softtabstop=2
+set autoindent=true
+set smartindent=true
+set cindent=true
+set hidden=true
+set showmode=false
+set backup=false
+set undofile=true
+set undodir=~./config/nvim/undodir
+set scrolloff=16
+```
+
+</details>
+
 ### Syntax on
 
 This setting enables syntax highlighting.
@@ -36,15 +66,7 @@ This will make copying text from your Nvim possible.
 
 Makes sure you use the appropriate amount of space when pressing <tab> when in insert mode
 
-### Tabstop = 2
-
-Makes sure that pressing <tab> only ads 2 spaces.
-
-### Shiftwidth = 2
-
-Makes sure that pressing <tab> only ads 2 spaces.
-
-### Softtabstop = 2
+### Tabstop = 2, Shiftwidth = 2, Softtabstop = 2
 
 Makes sure that pressing <tab> only ads 2 spaces.
 
