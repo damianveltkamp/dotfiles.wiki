@@ -64,6 +64,10 @@ set scrolloff=16
 set wrap=false
 ```
 
+## Setting explanation
+
+Below I will be explaining what each setting does to the best of my ability.
+
 ### Syntax on
 
 This setting enables syntax highlighting.
