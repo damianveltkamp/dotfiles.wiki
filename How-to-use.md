@@ -15,17 +15,29 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 #### Filetree mappings
 
 Opening up file tree: <Ctrl>n
+
 Opening up a directory / closing a directory and opening a file: <Enter>
+
 Opening up a directory / closing a directory and opening a file: Left mouse button
+
 Creating a new file or directory: n
+
 Deleting a file: d
+
 Renaming a file: r
+
 Moving a file: m
+
 Opening a file in a vertical split: v
+
 Opening a file in a horizontal split: b
+
 Showing hidden files: sh
+
 Hide hidden files: nsh
+
 Reload file tree: R
+
 Marking multiple files to perform a action on: M
 
 #### Searching for files and or text
