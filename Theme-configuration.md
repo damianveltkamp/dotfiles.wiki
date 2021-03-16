@@ -1,4 +1,4 @@
-## Theme documentation
+## Theme configuration
 
 In my setup I make use of the [Onedark vim](https://github.com/joshdick/onedark.vim) theme and
 [lualine](https://github.com/hoob3rt/lualine.nvim) status line.
