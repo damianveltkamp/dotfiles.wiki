@@ -21,7 +21,7 @@ require'lspconfig'.tsserver.setup{}
 
 Above is the most basic setup there is, you don't get autocompletion out of the box but we can set up some more fancy stuff.
 
-### On attach
+#### On attach
 
 If you want to set extra functionality for your language server you can do this by adding a on_attach function inside the setup{} brackets.
 
@@ -52,4 +52,77 @@ local on_attach = function(client, bufnr)
   buf_set_keymap('n', '[d', '<Cmd>lua vim.lsp.diagnostic.goto_prev()<CR>', opts)
   buf_set_keymap('n', ']d', '<Cmd>lua vim.lsp.diagnostic.goto_next()<CR>', opts)
 end
+```
+
+### Setting up Eslint and prettier
+
+If you want linting and prettier to work you have to install [efm languageserver](https://github.com/mattn/efm-langserver),
+[eslint_d](https://www.npmjs.com/package/eslint_d) and [prettier](https://prettier.io/docs/en/install.html).
+
+Installation command efm:
+
+```
+brew install efm-langserver
+```
+
+Installation command eslint_d:
+
+```
+npm install -g eslint_d
+```
+
+Installation command prettier:
+
+```
+npm install -g prettier
+```
+
+#### Configuring efm-langserver
+
+Code below is how you set up efm with linting and prettier
+
+```lua
+-- Below is a variable in wich you specify where you have prettier installed
+-- make sure you update the formatCommand path to the location where you have installed prettier
+local prettier = {
+  formatCommand = os.getenv('HOME') .. '/.nvm/versions/node/v14.15.4/bin/prettier ${--config-precedence:configPrecedence} ${--tab-width:tabWidth} ${--single-quote:singleQuote} ${--trailing-comma:trailingComma} --stdin-filepath ${INPUT}',
+  formatStdin = true
+}
+
+-- Below is a variable in wich you specify where eslint_d is installed, you dont need to change this
+-- as it should be the same for you.
+local eslint = {
+  lintCommand = "eslint_d -f unix --stdin",
+  lintIgnoreExitCode = true,
+  lintStdin = true
+}
+
+-- Below you can set some formatting options for prettier
+-- Format options for prettier
+local format_options_prettier = {
+  tabWidth = 2,
+  singleQuote = true,
+  trailingComma = 'all',
+  configPrecedence = 'prefer-file'
+}
+
+-- Below is a list of languages and a list of servers you want per language
+-- so for typescript we have prettier and eslint for example
+local languages = {
+  typescript = {prettier, eslint},
+  javascript = {prettier, eslint},
+  typescriptreact = {prettier, eslint},
+  javascriptreact = {prettier, eslint},
+  yaml = {prettier},
+  json = {prettier},
+  html = {prettier},
+  scss = {prettier},
+  css = {prettier},
+  markdown = {prettier}
+}
+
+require'lspconfig'.efm.setup{
+  on_attach = on_attach,
+  filetypes = vim.tbl_keys(languages)
+}
 ```
