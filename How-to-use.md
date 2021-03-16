@@ -14,7 +14,7 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 
 #### Filetree mappings
 
-Opening up file tree: <Ctrl>n
+Opening up file tree: **<Ctrl>n**
 
 Opening up a directory / closing a directory and opening a file: <Enter>
 
