@@ -14,11 +14,9 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 
 ### Filetree mappings
 
-**Opening up file tree:**
-<Ctrl>n
+**Opening up file tree:** <Ctrl>n
 
-**Opening up a directory / closing a directory and opening a file:**
-<Enter>
+**Opening up a directory / closing a directory and opening a file:** <Enter>
 
 **Opening up a directory / closing a directory and opening a file:** Left mouse button
 
@@ -44,13 +42,18 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 
 ### Searching for files and or text
 
-Searching for a file by filename: <Leader> f
-Searching for words in all files in the directory: <Leader> ps
+**Searching for a file by filename:** <Leader> f
+
+**Searching for words in all files in the directory:** <Leader> ps
 
 ### Using integrated git
 
-Opening up git status: <Leader> gs
-Staging files to be commited: s
-Unstaging files: u
-Opening buffer to write commit message for staged files: <Leader> gc
-Pushing commits: <Leader> gp
+**Opening up git status:** <Leader> gs
+
+**Staging files to be commited:** s
+
+**Unstaging files:** u
+
+**Opening buffer to write commit message for staged files:** <Leader> gc
+
+**Pushing commits:** <Leader> gp
