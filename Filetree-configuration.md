@@ -56,3 +56,22 @@ nmap <buffer> sh <Plug>(fern-action-hidden:set)
 " Lets you hide hidden files in filetree when pressing the keys nsh
 nmap <buffer> nsh <Plug>(fern-action-hidden:unset)
 ```
+
+Put the following inside your init.lua file:
+
+```lua
+function setGlobalVariable( key, value)
+  vim.api.nvim_set_var(key, value)
+end
+
+-- Unset default keymappings for fern
+setGlobalVariable('fern#disable_default_mappings', 1)
+
+-- Enables use of nerdfont
+setGlobalVariable('fern#renderer', 'nerdfont')
+
+-- Disable default filetree netrw from loading
+setGlobalVariable('loaded_netrw', 1)
+setGlobalVariable('loaded_netrwPlugin', 1)
+setGlobalVariable('loaded_netrwFileHandlers', 1)
+```
