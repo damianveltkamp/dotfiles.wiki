@@ -10,13 +10,13 @@ This makes the learning process a lot more fun!
 
 ## Keymappings
 
-If I refer to <Leader> key that will in this case be the space bar since I have set the leader key to space.
+If I refer to "Leader" key that will in this case be the space bar since I have set the leader key to space.
 
 ### Filetree mappings
 
-**Opening up file tree:** <Ctrl>n
+**Opening up file tree:** "Ctrl"n
 
-**Opening up a directory / closing a directory and opening a file:** <Enter>
+**Opening up a directory / closing a directory and opening a file:** "Enter"
 
 **Opening up a directory / closing a directory and opening a file:** Left mouse button
 
@@ -42,18 +42,18 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 
 ### Searching for files and or text
 
-**Searching for a file by filename:** <Leader> f
+**Searching for a file by filename:** "Leader" f
 
-**Searching for words in all files in the directory:** <Leader> ps
+**Searching for words in all files in the directory:** "Leader" ps
 
 ### Using integrated git
 
-**Opening up git status:** <Leader> gs
+**Opening up git status:** "Leader" gs
 
 **Staging files to be commited:** s
 
 **Unstaging files:** u
 
-**Opening buffer to write commit message for staged files:** <Leader> gc
+**Opening buffer to write commit message for staged files:** "Leader" gc
 
-**Pushing commits:** <Leader> gp
+**Pushing commits:** "Leader" gp
