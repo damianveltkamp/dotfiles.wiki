@@ -121,8 +121,56 @@ local languages = {
   markdown = {prettier}
 }
 
+-- Below is where you setup the efm language server and add the on_attach function
+-- and add all the filetypes you want this server to be appended on.
 require'lspconfig'.efm.setup{
   on_attach = on_attach,
-  filetypes = vim.tbl_keys(languages)
+
+  -- Tell efm what filetypes to append to
+  filetypes = vim.tbl_keys(languages),
+
+  -- Set some extra settings
+  init_options = {
+    -- Enable document formatting
+    documentFormatting = true,
+
+    -- Enable hover information functionality
+    hover = true,
+
+    -- Enable the use of symbols
+    documentSymbol = true,
+
+    -- Enable the use of code actions
+    codeAction = true,
+
+    -- Enable autocompletion popup
+    completion = true
+  },
+
+  settings = {
+    -- This is the location where error messages wil be written to
+    -- this is nice for debugging your language server
+    log_file = '~/.config/efm.log',
+
+    -- These are the paths efm will look for eslint settings and prettier settings
+    -- inside a project you are working on
+    rootMarkers = {
+      ".lua-format",
+      ".eslintrc.cjs",
+      ".eslintrc",
+      ".eslintrc.json",
+      ".eslintrc.js",
+      ".prettierrc",
+      ".prettierrc.js",
+      ".prettierrc.json",
+      ".prettierrc.yml",
+      ".prettierrc.yaml",
+      ".prettier.config.js",
+      ".prettier.config.cjs",
+    },
+
+    -- Setting the languages
+    languages = languages,
+  }
 }
 ```
