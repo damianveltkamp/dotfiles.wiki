@@ -1,6 +1,8 @@
 ## Theme documentation
 
-In my setup I make use of the [Onedark vim](https://github.com/joshdick/onedark.vim) theme.
+In my setup I make use of the [Onedark vim](https://github.com/joshdick/onedark.vim) theme and
+[lualine](https://github.com/hoob3rt/lualine.nvim) status line.
+If you want to look up all themes for the status line check [here](https://github.com/hoob3rt/lualine.nvim/blob/master/THEMES.md).
 In order to set this up you can add the following to your setup.
 
 ```lua
