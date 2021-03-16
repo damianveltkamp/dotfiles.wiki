@@ -2,17 +2,17 @@
 
 If you have chosen to install my nvim setup I will provide with some documentation on how to use the setup.
 
-### If you are not familiar with vim
+## If you are not familiar with vim
 
 If you have never used vim before I highly recommend learning the basic movements by playing this
 nice [game](https://vim-adventures.com/).
 This makes the learning process a lot more fun!
 
-### Keymappings
+## Keymappings
 
 If I refer to <Leader> key that will in this case be the space bar since I have set the leader key to space.
 
-#### Filetree mappings
+### Filetree mappings
 
 **Opening up file tree:** <Ctrl>n
 
@@ -40,12 +40,12 @@ If I refer to <Leader> key that will in this case be the space bar since I have 
 
 **Marking multiple files to perform a action on:** M
 
-#### Searching for files and or text
+### Searching for files and or text
 
 Searching for a file by filename: <Leader> f
 Searching for words in all files in the directory: <Leader> ps
 
-#### Using integrated git
+### Using integrated git
 
 Opening up git status: <Leader> gs
 Staging files to be commited: s
