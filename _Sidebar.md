@@ -5,3 +5,4 @@
 ## Plugins
 
 - [List of plugins](https://github.com/damianveltkamp/dotfiles/wiki/Plugins)
+- [LSP configuration](https://github.com/damianveltkamp/dotfiles/wiki/LSP-configuration)
