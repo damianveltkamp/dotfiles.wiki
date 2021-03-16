@@ -8,6 +8,14 @@ If you want to use the example below make sure you have these plugins installed:
 - [Fern render nerdfont vim](https://github.com/lambdalisue/fern-renderer-nerdfont.vim)
 - [Glyph palette vim](https://github.com/lambdalisue/glyph-palette.vim)
 
+### Install a nerdfont
+
+Also make sure you have installed a font from [nerdfont](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts),
+in my setup I have installed the [hack](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack) font.
+After installing make sure to set the font as a default font in your terminal.
+
+### Configuration
+
 Below an example of how I have set up fern, make sure to put the code below in the folder
 after/ftplugin/fern.vim inside your configuration directory otherwise this will not work.
 The after/ftplugin folder is where you want to put configuration that you want to load after all other
