@@ -16,7 +16,7 @@ fern.vim configuration will be loaded for bufferd with filetype fern.
 
 Below is vimscript:
 
-```vimscript
+```vim
 -- Enables nice colors for filetype icons
 call glyph_palette#apply()
 
