@@ -1,5 +1,6 @@
 ## Sane defaults
 
+- [How to use](https://github.com/damianveltkamp/dotfiles/wiki/How-to-use)
 - [Settings](https://github.com/damianveltkamp/dotfiles/wiki/Settings)
 
 ## Plugins
